@@ -1,0 +1,17 @@
+menu = {"Latte": 4.50, "Espresso": 3.00, "Cold Brew": 4.00, "Mocha": 5.00}
+
+receipt = {"customer": "","drink": "","price": 0.0}
+
+customer_name = input("Enter customer name: ")
+
+drink_choice = input("Enter drink (Latte, Espresso, Cold Brew, Mocha): ")
+
+receipt["customer"] = customer_name
+receipt["drink"] = drink_choice
+
+receipt["price"] = menu[drink_choice]
+
+print("\n--- Python Beans Coffee Shop ---")
+print("Customer:", receipt["customer"])
+print("Drink:", receipt["drink"])
+print(f"Total: ${receipt['price']:.2f}")
